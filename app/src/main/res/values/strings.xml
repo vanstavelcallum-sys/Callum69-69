@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Brokeback Mountain Info</string>
+    <string name="movie_title">Brokeback Mountain</string>
+    <string name="movie_year">2005</string>
+    <string name="movie_director">Director: Ang Lee</string>
+    <string name="movie_description">The story of a forbidden and secretive relationship between two cowboys, and their lives over the years. Directed by Ang Lee and starring Heath Ledger and Jake Gyllenhaal, it is a landmark film in LGBTQ+ cinema.</string>
+    <string name="synopsis">Synopsis</string>
+</resources>
